@@ -75,7 +75,7 @@
   <a href="mailto:aminmanouchehri77@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://instagram.com/YOUR_INSTAGRAM_ID" target="_blank">
+  <a href="https://instagram.com/m.aminmanouchehri" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
